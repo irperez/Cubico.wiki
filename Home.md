@@ -1,1 +1,15 @@
-Welcome to the UnitConverter wiki!
+# Welcome to the UnitConverter library documentation
+
+## Overview
+The UnitConverter API is an open source project that gives the ability to take measurements and provide basic operations on those measurements, even if the measurements are in different units of measure.
+
+
+Examples
+Lets assume that we have a measurement of 5ft and we would like to subtract that by 10cm.
+
+var length = new Measurement(5, "feet");
+var less = new Measurement(10, "cm");
+
+var result = length - less;
+//result = "";
+
