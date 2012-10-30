@@ -14,3 +14,10 @@ var less = new Measurement(10, "cm");
 var result = length - less;
 //result = "";
 
+
+### Road Map
+Planning to add enum support for each unit type and unit of measure, something along the lines of...
+UnitTypes.Length or UnitTypes.Mass
+Units.Inch or Units.Pounds
+
+var length = new Measurement(5, Units.Feet);
