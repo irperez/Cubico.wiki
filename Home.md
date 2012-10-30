@@ -23,3 +23,5 @@ Units.Inch or Units.Pounds
 var length = new Measurement(5, Units.Feet);
 
 * Currently the Measurement class only takes in doubles as the numeric component.  Planning to add support for all numerical types such as Integers, Decimals, Singles, etc.
+
+* Performance tweaks
