@@ -16,10 +16,10 @@ var result = length - less;
 
 
 ### Road Map
-1. Planning to add enum support for each unit type and unit of measure, something along the lines of...
+* Planning to add enum support for each unit type and unit of measure, something along the lines of...
 UnitTypes.Length or UnitTypes.Mass
 Units.Inch or Units.Pounds
 
 var length = new Measurement(5, Units.Feet);
 
-2. Currently the Measurement class only takes in doubles as the numeric component.  Planning to add support for all numerical types such as Integers, Decimals, Singles, etc.
+* Currently the Measurement class only takes in doubles as the numeric component.  Planning to add support for all numerical types such as Integers, Decimals, Singles, etc.
