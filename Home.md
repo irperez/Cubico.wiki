@@ -26,3 +26,4 @@ var length = new Measurement(5, Units.Feet);
 
 * Performance tweaks
 * Create a NuGet package
+* Add a Math module for well known formulas
