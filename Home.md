@@ -1,4 +1,4 @@
-# Welcome to the UnitConverter library documentation
+# Welcome to the Cubico Unit Conversion & Measurement library documentation
 
 ## Overview
 The UnitConverter API is an open source project that gives the ability to take measurements and provide basic operations on those measurements, even if the measurements are in different units of measure.
