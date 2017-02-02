@@ -12,7 +12,9 @@ var length = new Measurement(5, Units.Feet);
 var less = new Measurement(10, Units.Centimeters);
 
 var result = length - less;
+
 Console.WriteLine(result.ToString());
+
 4.67191601ft
 
 ### Road Map
